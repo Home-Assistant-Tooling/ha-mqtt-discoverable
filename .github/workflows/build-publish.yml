@@ -100,4 +100,6 @@ jobs:
             application_version=${{ github.ref_name }}
           push: true
           platforms: linux/arm64,linux/amd64,linux/arm/v7
-          tags: unixorn/ha-mqtt-discoverable:${{ github.ref_name }}
+          tags: |
+            unixorn/ha-mqtt-discoverable:${{ github.ref_name }}
+            unixorn/ha-mqtt-discoverable:latest
